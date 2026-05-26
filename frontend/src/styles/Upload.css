@@ -1,0 +1,192 @@
+/* Page layout */
+.upload-page {
+  min-height: calc(100vh - 200px);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(to right, #f4f7fb, #eef3ff);
+  padding: 30px;
+}
+
+/* Upload card */
+.upload-card {
+  width: 520px;
+  background: #ffffff;
+  padding: 35px 40px;
+  border-radius: 12px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.15);
+  transition: 0.3s;
+}
+
+/* Title */
+.upload-card h2 {
+  text-align: center;
+  color: #0d1b72;
+  margin-bottom: 3px;
+  font-size: 32px;
+}
+
+/* Subtitle */
+.upload-card p {
+  text-align: center;
+  color: #555;
+  margin-bottom: 12px;
+  font-size: 20px;
+}
+
+/* Upload group */
+.upload-group {
+  margin-bottom: 22px;
+}
+
+/* Labels */
+.upload-group label {
+  display: block;
+  font-weight: bold;
+  color: #0d47a1;
+  margin-bottom: 6px;
+  font-size:18px;
+}
+
+/* File input */
+.upload-group input[type="file"] {
+  width: 100%;
+  padding: 8px;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  background-color: #f9fbff;
+  cursor: pointer;
+  font-size: 16px;
+}
+
+/* Status display */
+.upload-group span {
+  display: block;
+  margin-top: 6px;
+}
+
+/* Status icons */
+.tick {
+  color: green;
+  font-size: 18px;
+  font-weight: bold;
+}
+
+.review {
+  color: orange;
+  font-size: 18px;
+  font-weight: bold;
+}
+
+.cross {
+  color: red;
+  font-size: 18px;
+  font-weight: bold;
+}
+
+/* Verification result box */
+.verification-result {
+  margin-top: 20px;
+  padding: 15px;
+  background: #eef7ff;
+  border-left: 5px solid #007bff;
+  border-radius: 5px;
+}
+
+/* Upload row */
+.upload-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 15px;
+  margin-bottom: 20px;
+}
+
+/* Submit button */
+.submit-btn {
+  width: 50%;
+  padding: 12px;
+  margin-top: 20px;
+  margin-left: 130px;
+  background: linear-gradient(90deg,#1e88e5,#1565c0);
+  color: white;
+  border: none;
+  font-size: 16px;
+  font-weight: bold;
+  border-radius: 30px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.submit-btn:hover {
+  transform: scale(1.03);
+  background: linear-gradient(90deg,#1565c0,#0d47a1);
+}
+
+/* Disabled button */
+.submit-btn:disabled {
+  background-color: #9e9e9e;
+  cursor: not-allowed;
+}
+
+/* Success page */
+.success-page {
+  text-align: center;
+  padding: 80px;
+}
+/* ================= HOVERING SUCCESS MESSAGE ================= */
+
+.success-message {
+  position: fixed;
+  top: 20px;
+  right: 20px;
+  background: #4caf50;
+  color: white;
+  padding: 15px 25px;
+  border-radius: 8px;
+  font-size: 16px;
+  font-weight: bold;
+  box-shadow: 0 6px 20px rgba(0,0,0,0.25);
+  z-index: 9999;
+  animation: slideIn 0.5s ease, fadeOut 0.5s ease 3s forwards;
+}
+
+/* Slide animation */
+@keyframes slideIn {
+  from {
+    transform: translateX(120%);
+    opacity: 0;
+  }
+  to {
+    transform: translateX(0);
+    opacity: 1;
+  }
+}
+
+/* Auto fade out */
+@keyframes fadeOut {
+  to {
+    opacity: 0;
+    transform: translateX(120%);
+  }
+}
+.navbar {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+/* push logout to right */
+.navbar .logout-btn {
+  margin-left: auto;
+  padding: 6px 12px;
+  background: red;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.navbar .logout-btn:hover {
+  background: darkred;
+}

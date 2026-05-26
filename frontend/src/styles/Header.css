@@ -1,0 +1,62 @@
+body {
+  margin: 0;
+  font-family: "Times New Roman", serif;
+}
+
+/* HEADER */
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background-color: #dff2fa;
+  padding: 6px 15px;
+  height: 100px; /* controls header height */
+  width: 79rem;
+  border-radius: 10px;
+  box-sizing: border-box;
+}
+
+/* LEFT LOGO */
+.header-logo {
+  width: 60px;
+  height: 83px;
+  padding-left: 30px;
+}
+
+/* RIGHT IMAGE */
+.header-principal {
+  width: 75px;
+  height: 75px;
+  border-radius: 50%;
+  object-fit: cover;
+  padding-right: 30px;
+}
+
+/* CENTER TEXT */
+.header-text {
+  flex: 1;
+  text-align: center;
+  line-height: 1.2;
+}
+
+/* COLLEGE NAME */
+.header-text h1 {
+  color: darkred;
+  font-size: 28px;
+  margin: 2px 0;
+}
+
+/* UNIVERSITY TEXT */
+.header-text h3 {
+  color: navy;
+  font-size: 15px;
+  margin: 2px 0;
+}
+
+/* NAAC TEXT */
+.header-text p {
+  color: navy;
+  font-size: 13px;
+  font-weight: bold;
+  margin: 2px 0;
+}
